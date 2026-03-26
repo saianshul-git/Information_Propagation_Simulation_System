@@ -1,0 +1,1244 @@
+[
+  {
+    "event_id": "evt_0",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_2",
+    "timestamp": 1774552708.5787988,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_1",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_3",
+    "timestamp": 1774552709.0402405,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_2",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_9",
+    "timestamp": 1774552708.725691,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_3",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_10",
+    "timestamp": 1774552708.5224073,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_4",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_13",
+    "timestamp": 1774552708.502607,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_5",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_18",
+    "timestamp": 1774552708.893035,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_6",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_20",
+    "timestamp": 1774552709.1095886,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_7",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_25",
+    "timestamp": 1774552709.2609825,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_8",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_0",
+    "receiver_id": "user_32",
+    "timestamp": 1774552708.4004858,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_9",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_18",
+    "receiver_id": "user_54",
+    "timestamp": 1774552711.008341,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_10",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_9",
+    "receiver_id": "user_6",
+    "timestamp": 1774552710.5316677,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_11",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_10",
+    "receiver_id": "user_8",
+    "timestamp": 1774552710.3835614,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_12",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_10",
+    "receiver_id": "user_51",
+    "timestamp": 1774552710.4047709,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_13",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_10",
+    "receiver_id": "user_58",
+    "timestamp": 1774552710.9394538,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_14",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_2",
+    "receiver_id": "user_4",
+    "timestamp": 1774552710.5707471,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_15",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_20",
+    "receiver_id": "user_8",
+    "timestamp": 1774552711.032896,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_16",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_13",
+    "receiver_id": "user_4",
+    "timestamp": 1774552710.6832247,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_17",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_6",
+    "receiver_id": "user_37",
+    "timestamp": 1774552712.3358696,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_18",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_6",
+    "receiver_id": "user_50",
+    "timestamp": 1774552712.5715103,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_19",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_6",
+    "receiver_id": "user_55",
+    "timestamp": 1774552713.246679,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_20",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_5",
+    "timestamp": 1774552712.5686495,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_21",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_12",
+    "timestamp": 1774552712.8651376,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_22",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_15",
+    "timestamp": 1774552712.8883553,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_23",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_19",
+    "timestamp": 1774552712.5230901,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_24",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_30",
+    "timestamp": 1774552712.3946788,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_25",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_4",
+    "receiver_id": "user_36",
+    "timestamp": 1774552712.4134185,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_26",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_15",
+    "receiver_id": "user_46",
+    "timestamp": 1774552714.6853886,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_27",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_5",
+    "receiver_id": "user_24",
+    "timestamp": 1774552715.024491,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_28",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_5",
+    "receiver_id": "user_39",
+    "timestamp": 1774552714.9447312,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_29",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_5",
+    "receiver_id": "user_42",
+    "timestamp": 1774552714.7385347,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_30",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_42",
+    "receiver_id": "user_22",
+    "timestamp": 1774552716.8043554,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_31",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_39",
+    "receiver_id": "user_31",
+    "timestamp": 1774552717.2163973,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_32",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_24",
+    "receiver_id": "user_27",
+    "timestamp": 1774552716.602214,
+    "user_type": "bot",
+    "step": 4
+  },
+  {
+    "event_id": "evt_33",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_24",
+    "receiver_id": "user_35",
+    "timestamp": 1774552716.9127395,
+    "user_type": "bot",
+    "step": 4
+  },
+  {
+    "event_id": "evt_34",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_46",
+    "receiver_id": "user_17",
+    "timestamp": 1774552717.0662801,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_35",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_31",
+    "receiver_id": "user_29",
+    "timestamp": 1774552719.0823958,
+    "user_type": "active",
+    "step": 5
+  },
+  {
+    "event_id": "evt_36",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_31",
+    "receiver_id": "user_56",
+    "timestamp": 1774552718.3043413,
+    "user_type": "active",
+    "step": 5
+  },
+  {
+    "event_id": "evt_37",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_27",
+    "receiver_id": "user_44",
+    "timestamp": 1774552719.232868,
+    "user_type": "normal",
+    "step": 5
+  },
+  {
+    "event_id": "evt_38",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_17",
+    "receiver_id": "user_52",
+    "timestamp": 1774552719.181779,
+    "user_type": "normal",
+    "step": 5
+  },
+  {
+    "event_id": "evt_39",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_52",
+    "receiver_id": "user_49",
+    "timestamp": 1774552720.7897599,
+    "user_type": "normal",
+    "step": 6
+  },
+  {
+    "event_id": "evt_40",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_49",
+    "receiver_id": "user_16",
+    "timestamp": 1774552723.0643716,
+    "user_type": "normal",
+    "step": 7
+  },
+  {
+    "event_id": "evt_41",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_16",
+    "receiver_id": "user_21",
+    "timestamp": 1774552724.7790518,
+    "user_type": "normal",
+    "step": 8
+  },
+  {
+    "event_id": "evt_42",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_16",
+    "receiver_id": "user_43",
+    "timestamp": 1774552725.1762023,
+    "user_type": "normal",
+    "step": 8
+  },
+  {
+    "event_id": "evt_43",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_21",
+    "receiver_id": "user_34",
+    "timestamp": 1774552726.8430655,
+    "user_type": "normal",
+    "step": 9
+  },
+  {
+    "event_id": "evt_44",
+    "info_id": "info_HEALTH",
+    "sender_id": "user_43",
+    "receiver_id": "user_48",
+    "timestamp": 1774552726.6154857,
+    "user_type": "normal",
+    "step": 9
+  },
+  {
+    "event_id": "evt_0",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_5",
+    "receiver_id": "user_4",
+    "timestamp": 1774552708.5792563,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_1",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_5",
+    "receiver_id": "user_11",
+    "timestamp": 1774552709.040698,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_2",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_5",
+    "receiver_id": "user_24",
+    "timestamp": 1774552708.7261486,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_3",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_5",
+    "receiver_id": "user_30",
+    "timestamp": 1774552708.5228648,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_4",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_5",
+    "receiver_id": "user_34",
+    "timestamp": 1774552708.5030646,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_5",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_11",
+    "receiver_id": "user_0",
+    "timestamp": 1774552710.8934925,
+    "user_type": "normal",
+    "step": 1
+  },
+  {
+    "event_id": "evt_6",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_24",
+    "receiver_id": "user_19",
+    "timestamp": 1774552710.3107257,
+    "user_type": "bot",
+    "step": 1
+  },
+  {
+    "event_id": "evt_7",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_24",
+    "receiver_id": "user_27",
+    "timestamp": 1774552711.0023663,
+    "user_type": "bot",
+    "step": 1
+  },
+  {
+    "event_id": "evt_8",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_24",
+    "receiver_id": "user_35",
+    "timestamp": 1774552710.4597063,
+    "user_type": "bot",
+    "step": 1
+  },
+  {
+    "event_id": "evt_9",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_1",
+    "timestamp": 1774552710.4009433,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_10",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_15",
+    "timestamp": 1774552711.2773426,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_11",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_16",
+    "timestamp": 1774552710.8562675,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_12",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_36",
+    "timestamp": 1774552711.0087986,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_13",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_40",
+    "timestamp": 1774552710.5321252,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_14",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_4",
+    "receiver_id": "user_53",
+    "timestamp": 1774552710.384019,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_15",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_1",
+    "receiver_id": "user_3",
+    "timestamp": 1774552712.4052284,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_16",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_1",
+    "receiver_id": "user_6",
+    "timestamp": 1774552712.9399114,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_17",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_1",
+    "receiver_id": "user_17",
+    "timestamp": 1774552712.5712047,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_18",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_1",
+    "receiver_id": "user_45",
+    "timestamp": 1774552713.0333536,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_19",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_1",
+    "receiver_id": "user_49",
+    "timestamp": 1774552712.6836822,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_20",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_16",
+    "receiver_id": "user_33",
+    "timestamp": 1774552712.336327,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_21",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_16",
+    "receiver_id": "user_49",
+    "timestamp": 1774552712.5152097,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_22",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_14",
+    "timestamp": 1774552712.5508544,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_23",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_18",
+    "timestamp": 1774552712.8888128,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_24",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_23",
+    "timestamp": 1774552713.3017645,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_25",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_28",
+    "timestamp": 1774552712.3513432,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_26",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_32",
+    "timestamp": 1774552712.9316728,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_27",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_0",
+    "receiver_id": "user_45",
+    "timestamp": 1774552712.685846,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_28",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_53",
+    "receiver_id": "user_37",
+    "timestamp": 1774552712.315708,
+    "user_type": "bot",
+    "step": 2
+  },
+  {
+    "event_id": "evt_29",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_14",
+    "receiver_id": "user_8",
+    "timestamp": 1774552714.9451888,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_30",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_18",
+    "receiver_id": "user_51",
+    "timestamp": 1774552714.7389922,
+    "user_type": "active",
+    "step": 3
+  },
+  {
+    "event_id": "evt_31",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_18",
+    "receiver_id": "user_54",
+    "timestamp": 1774552715.2580428,
+    "user_type": "active",
+    "step": 3
+  },
+  {
+    "event_id": "evt_32",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_6",
+    "receiver_id": "user_29",
+    "timestamp": 1774552714.804813,
+    "user_type": "active",
+    "step": 3
+  },
+  {
+    "event_id": "evt_33",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_6",
+    "receiver_id": "user_31",
+    "timestamp": 1774552715.2168548,
+    "user_type": "active",
+    "step": 3
+  },
+  {
+    "event_id": "evt_34",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_6",
+    "receiver_id": "user_55",
+    "timestamp": 1774552714.9431763,
+    "user_type": "active",
+    "step": 3
+  },
+  {
+    "event_id": "evt_35",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_37",
+    "receiver_id": "user_12",
+    "timestamp": 1774552715.0667377,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_36",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_17",
+    "receiver_id": "user_52",
+    "timestamp": 1774552714.628383,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_37",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_32",
+    "receiver_id": "user_10",
+    "timestamp": 1774552715.2333255,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_38",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_33",
+    "receiver_id": "user_48",
+    "timestamp": 1774552715.1358924,
+    "user_type": "bot",
+    "step": 3
+  },
+  {
+    "event_id": "evt_39",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_33",
+    "receiver_id": "user_59",
+    "timestamp": 1774552714.362152,
+    "user_type": "bot",
+    "step": 3
+  },
+  {
+    "event_id": "evt_40",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_8",
+    "receiver_id": "user_20",
+    "timestamp": 1774552716.7902174,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_41",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_8",
+    "receiver_id": "user_26",
+    "timestamp": 1774552717.064829,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_42",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_48",
+    "receiver_id": "user_43",
+    "timestamp": 1774552716.7795093,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_43",
+    "info_id": "info_POLITICS",
+    "sender_id": "user_31",
+    "receiver_id": "user_39",
+    "timestamp": 1774552716.5692835,
+    "user_type": "active",
+    "step": 4
+  },
+  {
+    "event_id": "evt_0",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_15",
+    "receiver_id": "user_4",
+    "timestamp": 1774552708.5798042,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_1",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_15",
+    "receiver_id": "user_46",
+    "timestamp": 1774552709.041246,
+    "user_type": "normal",
+    "step": 0
+  },
+  {
+    "event_id": "evt_2",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_1",
+    "timestamp": 1774552710.7266965,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_3",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_2",
+    "timestamp": 1774552710.5234127,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_4",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_5",
+    "timestamp": 1774552710.3313107,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_5",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_6",
+    "timestamp": 1774552710.9546592,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_6",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_12",
+    "timestamp": 1774552710.5252154,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_7",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_13",
+    "timestamp": 1774552711.1142051,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_8",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_16",
+    "timestamp": 1774552711.110594,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_9",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_19",
+    "timestamp": 1774552710.4602542,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_10",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_30",
+    "timestamp": 1774552710.3975205,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_11",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_4",
+    "receiver_id": "user_36",
+    "timestamp": 1774552711.1522691,
+    "user_type": "active",
+    "step": 1
+  },
+  {
+    "event_id": "evt_12",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_6",
+    "receiver_id": "user_9",
+    "timestamp": 1774552713.2778904,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_13",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_6",
+    "receiver_id": "user_29",
+    "timestamp": 1774552712.8568153,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_14",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_6",
+    "receiver_id": "user_55",
+    "timestamp": 1774552713.0093465,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_15",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_16",
+    "receiver_id": "user_21",
+    "timestamp": 1774552712.5326731,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_16",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_16",
+    "receiver_id": "user_33",
+    "timestamp": 1774552712.3845668,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_17",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_16",
+    "receiver_id": "user_43",
+    "timestamp": 1774552712.4057763,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_18",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_16",
+    "receiver_id": "user_49",
+    "timestamp": 1774552712.9404593,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_19",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_1",
+    "receiver_id": "user_7",
+    "timestamp": 1774552712.5717525,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_20",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_1",
+    "receiver_id": "user_27",
+    "timestamp": 1774552713.0339015,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_21",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_1",
+    "receiver_id": "user_28",
+    "timestamp": 1774552712.68423,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_22",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_13",
+    "receiver_id": "user_0",
+    "timestamp": 1774552712.336875,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_23",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_13",
+    "receiver_id": "user_40",
+    "timestamp": 1774552712.5157576,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_24",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_36",
+    "receiver_id": "user_0",
+    "timestamp": 1774552712.9602134,
+    "user_type": "active",
+    "step": 2
+  },
+  {
+    "event_id": "evt_25",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_5",
+    "receiver_id": "user_24",
+    "timestamp": 1774552712.5514023,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_26",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_5",
+    "receiver_id": "user_34",
+    "timestamp": 1774552712.8893607,
+    "user_type": "normal",
+    "step": 2
+  },
+  {
+    "event_id": "evt_27",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_49",
+    "receiver_id": "user_52",
+    "timestamp": 1774552715.3023124,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_28",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_34",
+    "receiver_id": "user_58",
+    "timestamp": 1774552714.351891,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_29",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_29",
+    "receiver_id": "user_26",
+    "timestamp": 1774552714.9322207,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_30",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_55",
+    "receiver_id": "user_31",
+    "timestamp": 1774552714.686394,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_31",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_14",
+    "timestamp": 1774552715.0254965,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_32",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_20",
+    "timestamp": 1774552714.9457366,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_33",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_22",
+    "timestamp": 1774552714.73954,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_34",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_38",
+    "timestamp": 1774552714.8053608,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_35",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_44",
+    "timestamp": 1774552715.2174027,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_36",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_47",
+    "timestamp": 1774552714.9437242,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_37",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_0",
+    "receiver_id": "user_57",
+    "timestamp": 1774552715.0672855,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_38",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_24",
+    "receiver_id": "user_35",
+    "timestamp": 1774552715.0834012,
+    "user_type": "bot",
+    "step": 3
+  },
+  {
+    "event_id": "evt_39",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_27",
+    "receiver_id": "user_44",
+    "timestamp": 1774552714.6289308,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_40",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_27",
+    "receiver_id": "user_56",
+    "timestamp": 1774552715.2338734,
+    "user_type": "normal",
+    "step": 3
+  },
+  {
+    "event_id": "evt_41",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_33",
+    "receiver_id": "user_48",
+    "timestamp": 1774552715.1364403,
+    "user_type": "bot",
+    "step": 3
+  },
+  {
+    "event_id": "evt_42",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_33",
+    "receiver_id": "user_59",
+    "timestamp": 1774552714.3627,
+    "user_type": "bot",
+    "step": 3
+  },
+  {
+    "event_id": "evt_43",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_58",
+    "receiver_id": "user_10",
+    "timestamp": 1774552716.7907653,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_44",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_31",
+    "receiver_id": "user_39",
+    "timestamp": 1774552717.065377,
+    "user_type": "active",
+    "step": 4
+  },
+  {
+    "event_id": "evt_45",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_22",
+    "receiver_id": "user_42",
+    "timestamp": 1774552716.7800572,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_46",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_35",
+    "receiver_id": "user_25",
+    "timestamp": 1774552717.1772077,
+    "user_type": "normal",
+    "step": 4
+  },
+  {
+    "event_id": "evt_47",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_10",
+    "receiver_id": "user_8",
+    "timestamp": 1774552718.844071,
+    "user_type": "normal",
+    "step": 5
+  },
+  {
+    "event_id": "evt_48",
+    "info_id": "info_FINANCE",
+    "sender_id": "user_10",
+    "receiver_id": "user_51",
+    "timestamp": 1774552718.616491,
+    "user_type": "normal",
+    "step": 5
+  }
+]

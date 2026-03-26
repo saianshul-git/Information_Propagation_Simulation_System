@@ -1,0 +1,91 @@
+{
+  "total_info_items": 3,
+  "high_risk": 2,
+  "medium_risk": 1,
+  "low_risk": 0,
+  "results": [
+    {
+      "info_id": "info_HEALTH",
+      "risk_level": "MEDIUM RISK",
+      "score": 4,
+      "reasons": [
+        "Moderately fast spread (5.0 shares/step)",
+        "Very wide reach (44 users)",
+        "Deep propagation chain (depth=10)"
+      ],
+      "metrics": {
+        "info_id": "info_HEALTH",
+        "spread_speed": 5.0,
+        "reach": 44,
+        "depth": 10,
+        "clustering": 0.0772,
+        "bot_ratio": 0.0444,
+        "total_events": 45,
+        "per_step": {
+          "0": 9,
+          "1": 8,
+          "2": 9,
+          "3": 4,
+          "4": 5,
+          "5": 4,
+          "6": 1,
+          "7": 1,
+          "8": 2,
+          "9": 2
+        }
+      }
+    },
+    {
+      "info_id": "info_POLITICS",
+      "risk_level": "HIGH RISK",
+      "score": 5,
+      "reasons": [
+        "Very fast spread (11.0 shares/step)",
+        "Very wide reach (43 users)"
+      ],
+      "metrics": {
+        "info_id": "info_POLITICS",
+        "spread_speed": 11.0,
+        "reach": 43,
+        "depth": 5,
+        "clustering": 0.0842,
+        "bot_ratio": 0.1364,
+        "total_events": 44,
+        "per_step": {
+          "0": 5,
+          "1": 10,
+          "2": 14,
+          "3": 11,
+          "4": 4
+        }
+      }
+    },
+    {
+      "info_id": "info_FINANCE",
+      "risk_level": "HIGH RISK",
+      "score": 6,
+      "reasons": [
+        "Very fast spread (9.8 shares/step)",
+        "Very wide reach (48 users)",
+        "Deep propagation chain (depth=6)"
+      ],
+      "metrics": {
+        "info_id": "info_FINANCE",
+        "spread_speed": 9.8,
+        "reach": 48,
+        "depth": 6,
+        "clustering": 0.0771,
+        "bot_ratio": 0.0612,
+        "total_events": 49,
+        "per_step": {
+          "0": 2,
+          "1": 10,
+          "2": 15,
+          "3": 16,
+          "4": 4,
+          "5": 2
+        }
+      }
+    }
+  ]
+}
