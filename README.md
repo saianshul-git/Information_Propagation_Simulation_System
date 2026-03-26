@@ -1,2 +1,11 @@
 # Information_Propagation_Simulation_System
-Simulation-based system for analyzing how information propagates through social networks and identifying high-risk spread patterns using graph-based behavioural metrics such as speed, reach, depth, and clustering. The project provides explainable detection logic and interactive visualization without relying on real social media data.
+
+This project simulates how information spreads through a social network and identifies high-risk propagation patterns using behavioural metrics such as reach, speed, depth, and clustering.
+
+The system is divided into four modules:
+- Person A: Network and event simulation
+- Person B: Propagation tracking and metric computation
+- Person C: Risk detection and explanation
+- Person D: Visualization and logging
+
+The project uses synthetic data and does not rely on real social media content.
